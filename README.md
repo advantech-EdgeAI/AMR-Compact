@@ -42,10 +42,11 @@ _Top-down view in the table-and-chair area, where the demo run starts._
 | Visualisation  | Foxglove (Studio + `foxglove_bridge`)                                                                |
 | GPU            | NVIDIA RTX class GPU. We run Isaac Sim on one GPU (about 8 GB of VRAM) and Perceptor on a second GPU |
 
-### What is simulated and what is not (please read)
+### What is real and what is simulated (please read)
 
-- Localization is **not** simulator ground truth. The robot localizes itself with real visual odometry (cuVSLAM) fused with wheel odometry. The start pose is set once when a run begins.
-- The occupancy map comes from the simulated scene, not from a mapping run.
+- **No fake values are fed into the pipeline.** Localization and navigation only use sensor data (camera images, depth, wheel odometry) that the simulated robot publishes on the same ROS topics as the real AMR. No simulator ground truth is given to localization or Nav2.
+- **Localization works the same way as on the real AMR:** cuVGL (visual global localization) gives the pose at start-up, and cuVSLAM fused with wheel odometry keeps correcting it while the robot drives. In the runs shown here the start pose was entered once by hand instead (see [docs/run.md](docs/run.md), step 4).
+- The sensors themselves (camera, wheel encoders) are simulated by Isaac Sim, and the occupancy map is generated from the scene model.
 - The scene, robot model and map are Advantech assets and are **not included** in this repository.
 
 ## Set up the environment
