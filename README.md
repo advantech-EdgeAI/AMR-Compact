@@ -9,9 +9,9 @@ The same Perceptor bringup that runs on our real AMR (MIC-732) runs against the 
 
 ## Demo
 
-[![AMR-Compact demo](media/poster.jpg)](media/demo.mp4)
+![AMR-Compact demo preview](media/demo_preview.gif)
 
-_Click the image to play ([`media/demo.mp4`](media/demo.mp4), 71 s, no audio)._
+_Preview (36 s, 2x faster than the full video). Full video: [`media/demo.mp4`](media/demo.mp4) (71 s, no audio, download to play)._
 
 - **Left:** Isaac Sim, chase camera following the robot.
 - **Right:** Foxglove, 3D view behind the robot: map, global and local costmaps, the Nav2 plan and the robot's TF frames.
