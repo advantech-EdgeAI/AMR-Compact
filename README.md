@@ -9,6 +9,8 @@ The same Perceptor bringup that runs on our real AMR (MIC-732) runs against the 
 
 > [!TIP]
 > For more technical and parameter details, see [Visual Navigation with Isaac ROS Perceptor](https://github.com/advantech-EdgeAI/AMR-DevKit/wiki/03-visual-navigation) in the AMR DevKit wiki.
+>
+> The wiki is based on a real robot with **three ZED X cameras**, while this repository uses **one front camera**. Adjust the parameters for your camera configuration. Maps cannot be shared between the two configurations.
 
 ## Demo
 
