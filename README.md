@@ -1,3 +1,6 @@
+> [!TIP]
+> For more technical and parameter details, see [Visual Navigation with Isaac ROS Perceptor](https://github.com/advantech-EdgeAI/AMR-DevKit/wiki/03-visual-navigation) in the AMR DevKit wiki.
+
 # AMR-Compact
 
 Working AMR with one RGBd Camera.
