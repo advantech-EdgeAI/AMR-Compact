@@ -1,6 +1,3 @@
-> [!TIP]
-> For more technical and parameter details, see [Visual Navigation with Isaac ROS Perceptor](https://github.com/advantech-EdgeAI/AMR-DevKit/wiki/03-visual-navigation) in the AMR DevKit wiki.
-
 # AMR-Compact
 
 Working AMR with one RGBd Camera.
@@ -9,6 +6,9 @@ This repository documents our **AMR navigating in simulation** with a single RGB
 [NVIDIA Isaac Perceptor](https://nvidia-isaac-ros.github.io/v/release-3.2/reference_workflows/isaac_perceptor/index.html)
 (cuVSLAM + nvblox) and Nav2 on [NVIDIA Isaac Sim](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/installation/install_container.html).
 The same Perceptor bringup that runs on our real AMR (MIC-732) runs against the simulated robot with only a few simulation options (see [docs/sim-changes.md](docs/sim-changes.md)).
+
+> [!TIP]
+> For more technical and parameter details, see [Visual Navigation with Isaac ROS Perceptor](https://github.com/advantech-EdgeAI/AMR-DevKit/wiki/03-visual-navigation) in the AMR DevKit wiki.
 
 ## Demo
 
